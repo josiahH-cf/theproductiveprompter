@@ -1,0 +1,14 @@
+{
+  "source": {
+    "revision_source_version": "1.0.0",
+    "canonical_url": "https://theproductiveprompter.com/docs/from-software-programmers-to-software-pragmatists.html",
+    "slug": "from-software-programmers-to-software-pragmatists",
+    "title": "From Software Programmers to Software Pragmatists",
+    "original_published_timestamp": "2026-12-02T12:00:00-05:00",
+    "source_html_sha256": "b0d7cf13b0c350a548c61585b211584a996d14ada0de4141badd5ff85f92871a",
+    "source_markdown_sha256": "04b036fa44244777795facf1998934cf8088a103fcafc1418bacdbd422f33a62",
+    "source_commit": null,
+    "source_observed_at": "2026-12-02T14:14:53Z"
+  },
+  "article_markdown": "# From Software Programmers to Software Pragmatists\n\nI think anyone can be a software developer today. You can ask AI to teach you how to build something and have it walk you through the work as you go.\n\nIf you’ve never written code, start with one thing you want the software to do. Ask AI to explain the first step. Run what you build, change something and see what happens. You learn to program by making something you wanted in the first place.\n\nIf you know a little code, you can learn GitHub the same way. Ask AI to help you make a branch, understand what changed and put together a pull request. You learn how to manage a project using code you already care about.\n\nIf you’ve been writing software for years, you can go deeper. A project like [REA](https://github.com/morluto/rea) can help you study how an open-source program works. You can take what you learn and build a tool of your own to share as open source.\n\nKnowing how to program used to be the price of admission. Now more of us get to decide what should exist. Say you sell at a weekend market. A tool that shows what sold and what came home is useful if it helps you decide what to bring next Saturday. You know the decision you need to make. That tells you what the software needs to do.\n\nThat’s what I mean by software pragmatists. You use what you know about a problem to build something people will actually use.\n\nHard systems still need skilled developers and the engineering principles they use to design, test and maintain them. If I have a new idea, I can build a first version myself and see whether it helps someone before I hire a developer.\n"
+}
