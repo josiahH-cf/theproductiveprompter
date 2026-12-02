@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="AI can teach people to build software as they go. The next question is what’s worth making and who will use it.">
+    <meta name="description" content="A practical three-level path for using AI to build, check, revise, and understand useful software, from a first browser tool to GitHub and system investigation.">
     <meta name="author" content="Josiah Hunter">
     <meta name="robots" content="index, follow">
     <title>From Software Programmers to Software Pragmatists | Josiah Hunter</title>
@@ -13,28 +13,28 @@
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="The Productive Prompter">
     <meta property="og:title" content="From Software Programmers to Software Pragmatists">
-    <meta property="og:description" content="AI can teach people to build software as they go. The next question is what’s worth making and who will use it.">
+    <meta property="og:description" content="A practical three-level path for using AI to build, check, revise, and understand useful software, from a first browser tool to GitHub and system investigation.">
     <meta property="og:url" content="https://theproductiveprompter.com/docs/from-software-programmers-to-software-pragmatists.html">
     <meta property="article:published_time" content="2026-12-02T12:00:00-05:00">
-    <meta property="article:modified_time" content="2026-12-02T12:00:00-05:00">
+    <meta property="article:modified_time" content="2026-12-02T18:26:38Z">
     <meta property="article:author" content="Josiah Hunter">
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="From Software Programmers to Software Pragmatists">
-    <meta name="twitter:description" content="AI can teach people to build software as they go. The next question is what’s worth making and who will use it.">
-    <meta name="article-flow-revision" content="04b036fa44244777795facf1998934cf8088a103fcafc1418bacdbd422f33a62">
-    <meta name="article-flow-recipe" content="{&quot;archetype&quot;:&quot;reference-guide&quot;,&quot;opening&quot;:&quot;claim&quot;,&quot;ending&quot;:&quot;checklist&quot;,&quot;summary&quot;:&quot;always&quot;,&quot;narrative_person&quot;:&quot;second&quot;}">
+    <meta name="twitter:description" content="A practical three-level path for using AI to build, check, revise, and understand useful software, from a first browser tool to GitHub and system investigation.">
+    <meta name="article-flow-revision" content="de404b5a5d358995ccf67ef1f76c25703782d32440aed093b3140f3c7feb4752">
+    <meta name="article-flow-recipe" content="{&quot;archetype&quot;:&quot;tutorial&quot;,&quot;opening&quot;:&quot;failure&quot;,&quot;ending&quot;:&quot;next-action&quot;,&quot;summary&quot;:&quot;never&quot;,&quot;narrative_person&quot;:&quot;mixed&quot;}">
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
         "@type": "BlogPosting",
         "headline": "From Software Programmers to Software Pragmatists",
-        "description": "AI can teach people to build software as they go. The next question is what\u2019s worth making and who will use it.",
+        "description": "A practical three-level path for using AI to build, check, revise, and understand useful software, from a first browser tool to GitHub and system investigation.",
         "url": "https://theproductiveprompter.com/docs/from-software-programmers-to-software-pragmatists.html",
         "mainEntityOfPage": "https://theproductiveprompter.com/docs/from-software-programmers-to-software-pragmatists.html",
         "datePublished": "2026-12-02T12:00:00-05:00",
-        "dateModified": "2026-12-02T12:00:00-05:00",
+        "dateModified": "2026-12-02T18:26:38Z",
         "inLanguage": "en-US",
-        "wordCount": 307,
+        "wordCount": 3730,
         "keywords": ["AI", "Software Development"],
         "author": {"@type": "Person", "name": "Josiah Hunter", "url": "https://theproductiveprompter.com/"},
         "publisher": {"@type": "Person", "name": "Josiah Hunter", "url": "https://theproductiveprompter.com/"},
@@ -42,7 +42,8 @@
     }
     </script>
     <script src="../script.js" defer></script>
-<meta name="article-flow-revision-source-sha256" content="04b036fa44244777795facf1998934cf8088a103fcafc1418bacdbd422f33a62">
+<meta name="article-flow-revision-visuals-sha256" content="a299b6f0c6e87ac1b864fc7b6e363637c88288a73214c427f1dc4ad128645c40">
+<meta name="article-flow-revision-source-sha256" content="de404b5a5d358995ccf67ef1f76c25703782d32440aed093b3140f3c7feb4752">
 </head>
 <body>
     <nav class="nav" id="nav">
@@ -63,17 +64,127 @@
             <article class="article-content">
                 <header class="article-header">
                     <h1>From Software Programmers to Software Pragmatists</h1>
-                    <div class="article-header__meta" role="group" aria-label="Article details"><span>By Josiah Hunter</span><span aria-hidden="true">•</span><time datetime="2026-12-02T12:00:00-05:00">December 2, 2026</time><span aria-hidden="true">•</span><span>1 min read</span></div>
+                    <div class="article-header__meta" role="group" aria-label="Article details"><span>By Josiah Hunter</span><span aria-hidden="true">•</span><time datetime="2026-12-02T12:00:00-05:00">December 2, 2026</time><span aria-hidden="true">•</span><span>16 min read</span></div>
                 </header>
                 <!-- GENERATED_ARTICLE_START -->
-<p>I think anyone can be a software developer today. You can ask AI to teach you how to build something and have it walk you through the work as you go.</p>
-<p>If you’ve never written code, start with one thing you want the software to do. Ask AI to explain the first step. Run what you build, change something and see what happens. You learn to program by making something you wanted in the first place.</p>
-<p>If you know a little code, you can learn GitHub the same way. Ask AI to help you make a branch, understand what changed and put together a pull request. You learn how to manage a project using code you already care about.</p>
-<p>If you’ve been writing software for years, you can go deeper. A project like <a href="https://github.com/morluto/rea">REA</a> can help you study how an open-source program works. You can take what you learn and build a tool of your own to share as open source.</p>
-<p>Knowing how to program used to be the price of admission. Now more of us get to decide what should exist. Say you sell at a weekend market. A tool that shows what sold and what came home is useful if it helps you decide what to bring next Saturday. You know the decision you need to make. That tells you what the software needs to do.</p>
-<p>That’s what I mean by software pragmatists. You use what you know about a problem to build something people will actually use.</p>
-<p>Hard systems still need skilled developers and the engineering principles they use to design, test and maintain them. If I have a new idea, I can build a first version myself and see whether it helps someone before I hire a developer.</p>
-<footer class="article-external-revision-attribution"><p>Drafting model: Unverified for the externally edited draft.</p></footer>
+<p>I failed Python and Java in undergrad.</p>
+<p>Over the last year and a half, I’ve built more than 50 applications. Now, when I have an idea for an application, I can write the code to make it happen. You can look through my <a href="https://github.com/josiahH-cf">GitHub projects and activity</a>, or the <a href="https://github.com/josiahH-cf/theproductiveprompter/commits/main/">commit history behind this site</a>, to see some of that work.</p>
+<p>I do it by working through the idea with AI. I explain what I want, build a version, run it, and look at what happened. When I don’t understand something, I ask. When something breaks, I bring that back into the conversation. As the application grows, I ask about the design decisions behind it.</p>
+<p>That’s why I think anyone can be a software developer today. You can ask AI to teach you how to build something and have it walk you through the work as you go.</p>
+<p>Let me show you what I mean at three different starting points. We’ll use a small market tally as our example, then look at how to learn from an existing application. The screenshots come from new ChatGPT conversations and working previews prepared for this article.</p>
+<h2>Level 0: “I don’t know anything about code”</h2>
+<p>Start with one thing you want the software to do.</p>
+<p>Say you sell handmade candles at a weekend market. You want to enter how many you brought, how many you sold, and the price. You want the tool to tell you what’s left and how much you sold in dollars. You already understand the decision this could help with: what should you bring next Saturday?</p>
+<p>Open a new ChatGPT conversation and start with something like this:</p>
+<blockquote><p>I have never written code. Help me build a tiny Market Tally that opens in my browser. I sell at a weekend market and want to enter starting stock, units sold, and price, then see stock left and total sales. I use Windows 11. Give me the smallest working version in one HTML file, with no installations or external libraries. Explain how to save and open it, and what HTML, CSS, and JavaScript each do. Keep it simple enough to read. We will improve it in the next message.</p></blockquote>
+<p>Change the computer and the problem to match yours. If you don’t know what “HTML file” means, ask. That question belongs in the conversation too.</p>
+<p>For this kind of small browser tool, HTML gives the page its fields and buttons. CSS controls how it looks. JavaScript makes it respond when you enter numbers or click a button. They can all live in one file while you learn.</p>
+<p>On Windows, the basic path is to paste the complete code into a plain-text editor, save it as <code>market-tally.html</code>, and open that file in your browser. In a Save As dialog, choose All files if needed so the name doesn’t become <code>market-tally.html.txt</code>. Ask AI to walk you through your actual screen if you get stuck. <a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Your_first_website">MDN’s first-website guide</a> is another useful reference as those pieces become familiar.</p>
+<p>In the fresh session for this article, ChatGPT produced the file and explained how to save it. The first in-chat preview showed the form, but clicking Calculate produced no result. That gave the next message something specific to work with:</p>
+<blockquote><p>I opened the HTML file in ChatGPT’s in-chat preview. The form renders. I entered starting stock 20, units sold 16, and price 12.50. Clicking Calculate shows no result and no visible error. Help me understand and fix this.</p></blockquote>
+<p>The follow-up also asked for clear errors when someone entered a negative number or tried to sell more than they brought. ChatGPT changed the calculation to run directly from a button click and added visible validation and a startup message.</p>
+<p><img src="/assets/articles/from-software-programmers-to-software-pragmatists/level-zero-debugging-follow-up.jpg" alt="ChatGPT’s debugging reply explains the updated Calculate button, input validation, and a visible message when JavaScript has not started." loading="lazy" decoding="async"></p>
+<p>Captured from the new beginner teaching conversation on December 2, 2026. After the first preview showed no result, ChatGPT supplied an updated file and explained the changes.</p>
+<p>Now try numbers whose answer you already know. Bring 20 candles, sell 16, and charge $12.50 each. You should see 4 candles left and $200 in sales. Those are sales before costs or tax.</p>
+<p>The updated interactive preview was checked with those numbers. It returned 4 left and $200.00. Entering 21 sold produced “Units sold cannot exceed starting stock.” Entering −1 produced a message requiring zero or greater. The error appeared with no sales total.</p>
+<p><img src="/assets/articles/from-software-programmers-to-software-pragmatists/level-zero-working-app.jpg" alt="The working Market Tally preview shows starting stock of 20, 16 units sold, a price of 12.50, four units left, and total sales of 200 dollars." loading="lazy" decoding="async"></p>
+<p>Captured from the updated ChatGPT interactive preview on December 2, 2026, after Calculate was clicked. The displayed result is 4 units left and $200.00 in sales.</p>
+<p>That is already a useful little cycle. Describe the problem, get a first version, try it, explain what happened, and check the change. You’re learning what a program should accept, how it should respond, and how to tell whether it does what you asked.</p>
+<p>If you run into an error, bring back the exact error or a screenshot. Tell AI what you entered, what happened, and what you expected. “I entered 21 sold and got negative stock” gives the next conversation a clear purpose. You can then ask why the fix works and have AI explain the relevant lines.</p>
+<p>You learn to program by making something you wanted in the first place.</p>
+<h2>Level 1: “I can change code, but I don’t understand GitHub”</h2>
+<p>Once a version works, you’ll probably want to keep improving it. You also want to keep track of the version that worked.</p>
+<p>This is a good time to learn GitHub. You can learn it using the same little application you already care about.</p>
+<p>Start a fresh conversation:</p>
+<blockquote><p>I can edit a little code, but I do not understand GitHub or how developers manage changes. I have a working one-file browser tool called Market Tally. I want to add a low-stock warning without losing the working version. Teach me using this project: explain repository, commit, branch, diff, and pull request in ordinary language, then walk me through the GitHub website steps. Assume I have a GitHub account but Git is not installed. Define the warning as remaining stock less than 5; explain how to test 4, 5, and 6.</p></blockquote>
+<p>These words become easier when they describe something you’re doing:</p>
+<div class="article-table-wrap" data-column-count="2"><table><thead><tr>
+<th>Term</th>
+<th>What it means for the market tally</th>
+</tr></thead><tbody>
+<tr><td>Repository</td><td>The project’s files and their recorded history.</td></tr>
+<tr><td>Commit</td><td>A saved change with a message explaining what you changed.</td></tr>
+<tr><td>Branch</td><td>A separate line of changes where you can develop the low-stock warning.</td></tr>
+<tr><td>Diff</td><td>The comparison showing which lines changed.</td></tr>
+<tr><td>Pull request</td><td>The place to review your proposed change before merging it into the main version.</td></tr>
+</tbody></table></div>
+<p><a href="https://docs.github.com/en/get-started/using-github/hello-world">GitHub’s Hello World walkthrough</a> takes you through that process in the website. For our example, create a repository, add the working HTML file, and create a branch called <code>low-stock-warning</code>. Make the change on that branch, commit it, and open a pull request against <code>main</code>. Download the branch’s files into a separate folder to try the updated version in your browser. Editing a file on GitHub does not update the copy already on your computer.</p>
+<p>Before you merge, ask another question:</p>
+<blockquote><p>Walk me through the diff. Explain what changed and why. The warning should appear when fewer than five units remain. What should happen at four, five, and six? Help me check those cases and write a short pull request description.</p></blockquote>
+<p>In the teaching conversation, the next step was a small code example: a paragraph for the warning and one line to show or hide it. ChatGPT explained the change and wrote a pull request description with the tests still marked as pending. Then the complete working file went back into the conversation:</p>
+<blockquote><p>Add the warning to this complete working file. Show it only after a valid calculation leaves fewer than five units. Hide it when I change an input, enter invalid numbers, or have five or more remaining. Preserve the calculation and validation. Give me the updated file and an interactive preview so I can check it.</p></blockquote>
+<p>The updated preview was checked with starting stock of 20 and a price of $12.50:</p>
+<div class="article-table-wrap" data-column-count="4"><table><thead><tr>
+<th>Units sold</th>
+<th>Stock left</th>
+<th>Total sales</th>
+<th>Observed warning</th>
+</tr></thead><tbody>
+<tr><td>16</td><td>4</td><td>$200.00</td><td>Shown</td></tr>
+<tr><td>15</td><td>5</td><td>$187.50</td><td>Hidden</td></tr>
+<tr><td>14</td><td>6</td><td>$175.00</td><td>Hidden</td></tr>
+</tbody></table></div>
+<p>Changing an input cleared the previous result and warning before Calculate was clicked again. Entering 21 sold still produced “Units sold cannot exceed starting stock.” There was no total or low-stock message. The new rule worked, and the earlier validation still did its job.</p>
+<p><img src="/assets/articles/from-software-programmers-to-software-pragmatists/level-one-low-stock-preview.jpg" alt="Market Tally shows 20 starting items, 16 sold, four left, 200 dollars in sales, and a warning that fewer than five units remain." loading="lazy" decoding="async"></p>
+<p>Captured from ChatGPT’s full file preview on December 2, 2026, after Calculate was clicked. Four units remain, so the new low-stock warning is visible.</p>
+<p>“Low stock” needed a definition before the code could implement it. Five was a decision we made about this example. If your next market needs a different threshold, you have a specific rule to change and specific cases to check.</p>
+<p>When you put this change through your own GitHub repository, your pull request description can explain the rule, the checks you ran, and what happened. The walkthrough here tested the actual app preview; the repository and pull request steps above are for you to follow with your own copy.</p>
+<p>This is also where design principles start to make sense. Keep the stock calculation in one place so different parts of the page don’t disagree. Keep the change small enough to review. Give the change a useful name. Check the behavior you meant to change and the behavior you expected to preserve.</p>
+<p>You can ask AI to explain every one of those decisions while you work through them. You can also ask it to manage the steps in a coding environment connected to your files and repository. Either way, the project gives the lesson a purpose.</p>
+<h2>Level 2: “I want to understand how a whole system works”</h2>
+<p>Eventually, you may find an application that does something close to what you want. You want to understand how the feature works and build something suited to your own problem.</p>
+<p>A project like <a href="https://github.com/morluto/rea">REA</a> gives a coding agent tools to investigate existing software. The agent can inspect the files, follow connections between parts of the application, and use what it finds to explain the design. You can take that understanding into a tool of your own and share it as open source.</p>
+<p>Start small. REA has a <a href="https://rea.tools/examples/notes-example.zip">six-file Notes example</a> with an Export notes button. The question is simple: when I click that button, how does a CSV file appear in my Downloads folder?</p>
+<p>REA’s <a href="https://rea.tools/get-started/">setup guide</a> walks through installing a supported Node.js version and connecting REA to a local coding agent. From a separate working folder, the setup command is:</p>
+<pre><code class="language-sh">npx rea-agents@latest setup</code></pre>
+<p>Choose your coding agent, review the setup plan, and restart the agent afterward. You can skip the optional native decompiler for this JavaScript example. REA calls its agent connection MCP; here, that just means the agent has a way to use REA’s inspection tools.</p>
+<p>A regular ChatGPT conversation can help you understand the steps. Start by explaining what you already know and what you want to learn:</p>
+<blockquote><p>I can build small apps with AI. Now I want to understand how an existing system works and use that knowledge in my own app. Help me use REA with its official Notes example. Start with a short practical plan: connect REA to a local coding agent, trace the Export notes button to its CSV file, then add a similar export to my one-file browser-based Market Tally. Explain unfamiliar terms in plain English. Distinguish what this chat is explaining from what my local agent must actually run.</p></blockquote>
+<p>Include the REA and Notes example links above so the conversation has the right starting point. The actual inspection runs where REA and the application files are available. Give your connected coding agent this task:</p>
+<blockquote><p>Download the Notes example from https://rea.tools/examples/notes-example.zip into a new folder. Use REA to trace the Export notes button. Show me the files that connect the button to the CSV writer, explain where the file goes, and identify its columns. Then explain how we could use the same pattern to export data from my own app.</p></blockquote>
+<p>The <a href="https://rea.tools/guides/javascript/">JavaScript walkthrough</a> follows that feature through the source. The page calls <code>notes.exportCsv()</code>. A small bridge sends a message named <code>notes:export</code> to the application’s main process. Its handler formats the notes and writes <code>notes.csv</code> to Downloads, with <code>id</code> and <code>title</code> columns.</p>
+<p>For this walkthrough, REA was run against those six files. It followed the export message to its handler by reading the source. That is a concrete explanation of how the pieces connect; running the application is a separate check. The follow-up ChatGPT conversation used those results to work through the design.</p>
+<p>Before asking for code, talk through how that design fits the market tally. The fresh chat separated the export into three jobs: read the current values, format them as CSV, and download the file. The tally also needs a Product name field so the exported row can say which item it describes.</p>
+<p>Then give the conversation your working file and ask for the change:</p>
+<blockquote><p>Add a Product name field and CSV export to my market tally. Separate the work into reading and checking the current values, formatting a CSV row, and downloading the file. Export should use what is in the boxes now, even if I haven’t clicked Calculate. Keep the existing calculation, validation, and low-stock rule. Show the generated CSV on the page too. Use a product name containing a comma and quotation marks, such as Candle, &quot;large&quot;, so we can check that it stays in one column.</p></blockquote>
+<p>You’ve taken a feature apart into understandable jobs. The interface collects the request. A function formats the data. Another step saves it. For our browser tool, a <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/a#download">download</a> replaces the desktop app’s direct file write. The browser’s settings decide where the file goes. That gives you a useful design you can apply without copying the whole application around it.</p>
+<figure class="article-visual" data-visual-id="adapt-the-export" data-asset-sha256="7e7e6648171fae74f70192ee3c879dcba46bf23fa8c9e18f5dd8f8575a05beb2"><img src="/assets/articles/from-software-programmers-to-software-pragmatists/adapt-the-export.svg" alt="An export button collects records and formats CSV. The desktop route writes to Downloads; the browser route requests a download. Both end by opening and checking the file." loading="lazy" decoding="async"><figcaption><strong>One export idea, two ways to save.</strong> The formatting job stays the same. How the file is saved depends on where the app runs.</figcaption></figure>
+<p>The continuation produced a new file with that product field and an Export CSV button. In its live preview, the numbers were changed to 10 starting, 3 sold, and $2.50 each. Export was clicked without clicking Calculate first. The app showed 7 left and $7.50 in sales, and the browser saved <code>market-tally.csv</code>.</p>
+<p><img src="/assets/articles/from-software-programmers-to-software-pragmatists/level-two-csv-export.jpg" alt="Market Tally shows a product named Candle, &quot;large&quot;, seven units left, 7.50 dollars in sales, generated CSV, and a successful download notification." loading="lazy" decoding="async"></p>
+<p>Captured from ChatGPT’s full file preview on December 2, 2026, after Export CSV was clicked. The browser saved market-tally.csv, and the downloaded file contained the displayed product and values.</p>
+<p>Here is what was actually in the downloaded file:</p>
+<pre><code class="language-csv">Product,Starting,Sold,Remaining,Price,Total
+&quot;Candle, &quot;&quot;large&quot;&quot;&quot;,10,3,7,2.50,7.50</code></pre>
+<p>Those extra quotation marks have a job. CSV uses commas to separate fields, so a comma inside a product name needs to stay part of the name. Quoting the field and doubling its internal quotation marks preserves that distinction. <a href="https://www.rfc-editor.org/rfc/rfc4180.html">RFC 4180 describes this CSV convention</a>.</p>
+<p>The downloaded file was read back as a CSV table. <code>Candle, &quot;large&quot;</code> stayed in one field, and all five numeric values matched the screen. Changing units sold to 11 produced the overselling error and no download. The four-, five-, and six-remaining checks also passed after the export change.</p>
+<p>When you open your own export in a spreadsheet, look at the actual cells. Does the name stay together? Are the quantities under the right headings? If you change a number and export again, does the new file contain the new number? You know what this file needs to mean, which gives you a practical way to check the code.</p>
+<h2>How this turns into your own system</h2>
+<p>Once the calculation, low-stock warning, and CSV export work, you have a small tool whose parts you can explain. The calculation gives you a result, the warning applies a rule you chose, and the export gives you something you can use elsewhere.</p>
+<p>Suppose you now want to compare four Saturdays and carry several products. That would be a next version to build. Before asking for more code, talk through what the comparison is supposed to help you decide.</p>
+<p>Selling 20 candles when you brought 20 tells you something different from selling 20 when you brought 50. The same sales total can lead to different plans for the next market. You might want to see what sold, what came home, and which products ran out.</p>
+<p>Now work through an ordinary day. You enter two products and their quantities. Later, you notice one number is wrong. Does changing it correct that day’s record, or add another record? If you download and import the same CSV twice, should anything change? If you raise the price next Saturday, last Saturday’s sales should still reflect its original price.</p>
+<p>Those are design decisions. You can discuss them in plain English before working out how the software will handle them.</p>
+<p>Try a prompt like this:</p>
+<blockquote><p>Help me extend Market Tally so I can compare Saturdays and track several products. Ask what decisions I want the comparison to support. Then show me a small example with two products across two dates. Explain what happens when I correct a number, change a price, or import the same file twice. Help me choose those rules before writing the next version.</p></blockquote>
+<p>Ask where the records will live, too. Should they stay on this computer? Do you need them on your phone at the market? Does another person need to enter sales? Each answer changes what you should build next.</p>
+<p>When that next version is ready, try the example records before adding a month’s worth of data. Make a correction. Change a price. Reload the page. Check whether the history still says what you expect.</p>
+<p>This is how a small piece of code can grow into a system you understand. Each step starts with something you need it to do and a conversation about what that means.</p>
+<h2>Other people are doing this too</h2>
+<p>If you want to see someone else work through the same back-and-forth, Ethan Mollick’s <a href="https://www.oneusefulthing.org/p/speaking-things-into-existence">Speaking things into existence</a> is a useful example. He describes getting help setting up an unfamiliar coding environment, asking for a driving game, turning it into a firetruck game, and working through a bug by reporting what went wrong. His article includes videos of the results.</p>
+<p>Simon Willison’s <a href="https://simonwillison.net/2024/Mar/30/ocr-pdfs-images/">browser OCR project</a> shows the process from an experienced developer’s perspective. He combined existing code with AI assistance, then asked for practical improvements. You can <a href="https://tools.simonwillison.net/ocr">try the tool</a> and follow the conversations and development history linked in his article.</p>
+<p>For a deeper REA example, the <a href="https://github.com/N0zoM1z0/dx-ball">DX-Ball reconstruction project</a> documents using REA with a coding agent to recover the old game’s behavior. Its <a href="https://rea.tools/showcase/dx-ball/">sound-panning case study</a> follows one function from the executable into C and reports checking it against 3,205 executions of the original function. That is a concrete example of how far an investigation can go when you keep following the evidence and testing what you build.</p>
+<h2>What I mean by software pragmatists</h2>
+<p>Knowing how to program used to be the price of admission. Now more of us get to decide what should exist.</p>
+<p>The useful part of the market tally is the decision it helps someone make: what should I bring next Saturday? You know decisions like that in your own work. You know which information is hard to find, which task keeps getting repeated, and where a small tool would help someone take the next step.</p>
+<p>That knowledge gives the software a purpose.</p>
+<p>Most of the work happens in that conversation: describe what you want, try a small version, look at the result, and decide what to change.</p>
+<figure class="article-visual" data-visual-id="learn-by-building" data-asset-sha256="e65e4cd1f804fa722c099a988f1a734bf610de307f1c8d1e15586bdb83777d81"><img src="/assets/articles/from-software-programmers-to-software-pragmatists/learn-by-building.svg" alt="A workflow moves from a useful goal to a small build, a real run, and a check. Results lead either to another change or to a working version and the next useful goal." loading="lazy" decoding="async"><figcaption><strong>Learn by building something useful.</strong> Describe a useful outcome, build a small version, try it, and use what you observe to choose the next change.</figcaption></figure>
+<p>That’s what I mean by software pragmatists. You use what you know about a problem to build something people will actually use. You apply judgment to what you build and how it helps.</p>
+<p>Hard systems still need skilled developers and the engineering principles they use to design, test and maintain them. Those principles are also things you can ask about, practice, and understand as you build.</p>
+<p>If I have a new idea, I can build a first version myself and see whether it helps someone before I hire a developer. I can use it, change it, and keep learning from the result.</p>
+<p>Think about a task you understand well enough to explain to another person. What information would make it easier? What would you want the software to do with it?</p>
+<p>That’s enough to start the conversation. Build a version, try it, and let the next question come from using it.</p>
+<footer class="article-external-revision-attribution"><p>Revision text supplied in GPT; exact model unverified.</p></footer>
 <footer class="article-revision-handoff"><p><a href="from-software-programmers-to-software-pragmatists.revision.json">Article revision source (Markdown)</a></p></footer>
                 <!-- GENERATED_ARTICLE_END -->
             </article>
