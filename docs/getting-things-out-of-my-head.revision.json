@@ -1,0 +1,47 @@
+{
+  "source": {
+    "revision_source_version": "1.0.0",
+    "canonical_url": "https://theproductiveprompter.com/docs/getting-things-out-of-my-head.html",
+    "slug": "getting-things-out-of-my-head",
+    "title": "Getting Things Out of My Head",
+    "original_published_timestamp": "2026-12-08T12:00:00-05:00",
+    "source_html_sha256": "be7010bcdea6f905df4a11df2c3bcbf8fd598219921784444636c293424dbfae",
+    "source_markdown_sha256": "f9d2225b7ea82e0de4f57945708564c0312f573de29b44daa892c1eda448216f",
+    "source_commit": null,
+    "source_observed_at": "2026-12-08T12:27:41Z"
+  },
+  "article_markdown": "\nBefore I had a system for my tasks, the hardest part was deciding what to focus on when I changed places. What could I get done while I was out of the house? What needed my attention at work? What made sense when I got home? I had to get my bearings each time.\n\nI went back and forth between Notion and Todoist for a long time. I could shape Notion around the way I wanted to work, and I could see myself spending more time changing the system than doing the tasks in it. I settled on Todoist and worked within what it already did.\n\n[Getting Things Done](https://gettingthingsdone.com/what-is-gtd/) gave me a way to think about getting commitments out of my head and deciding what to do with them. I wanted one place I could trust to hold my tasks. When an idea came up, I could put it in the inbox and get back to what I was doing. As I planned through the week, I could decide what to do with the things I had captured and put them in the projects they belonged to.\n\nThe projects gave me a place to keep related tasks together. Where I was helped me decide which of those tasks I could work on. When I went from work to home, I could come back to the same system and pick up the tasks that made sense there. I had somewhere to look when I needed to figure out what to focus on.\n\n![Four steps in the author's early task system: capture in the inbox, plan through the week, group tasks by project, and choose a task that fits the current context.](/assets/articles/getting-things-out-of-my-head/my-task-flow.svg)\n\n*Conceptual reconstruction of how I used Todoist. I chose what to work on based on where I was.*\n\nThis is Part 1 of the series. In Part 2, I'll get into Obsidian and what I wanted to keep beyond my task list.\n",
+  "visuals": [
+    {
+      "visual_id": "my-task-flow",
+      "kind": "workflow",
+      "title": "How I used one task list",
+      "placement": {
+        "after_paragraph": "The projects gave me a place to keep related tasks together. Where I was helped me decide which of those tasks I could work on. When I went from work to home, I could come back to the same system and pick up the tasks that made sense there. I had somewhere to look when I needed to figure out what to focus on."
+      },
+      "alt_text": "Four steps in the author's early task system: capture in the inbox, plan through the week, group tasks by project, and choose a task that fits the current context.",
+      "caption": "Conceptual reconstruction of how I used Todoist. I chose what to work on based on where I was.",
+      "labels": [
+        "Capture in inbox",
+        "Plan the week",
+        "Group by project",
+        "Choose in context"
+      ],
+      "edges": [
+        {
+          "from": 0,
+          "to": 1
+        },
+        {
+          "from": 1,
+          "to": 2
+        },
+        {
+          "from": 2,
+          "to": 3
+        }
+      ],
+      "public_path": "/assets/articles/getting-things-out-of-my-head/my-task-flow.svg"
+    }
+  ]
+}

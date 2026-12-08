@@ -5,10 +5,17 @@
     <link>https://theproductiveprompter.com/docs/blog.html</link>
     <description>Practical writing on AI workflows, prompting systems, evaluation, and publication design.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 18:26:38 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 12:00:00 -0500</lastBuildDate>
     <atom:link href="https://theproductiveprompter.com/feed.xml" rel="self" type="application/rss+xml"/>
 
     <!-- ARTICLE_FLOW_FEED_START -->
+<item>
+  <title>Getting Things Out of My Head</title>
+  <link>https://theproductiveprompter.com/docs/getting-things-out-of-my-head.html</link>
+  <guid isPermaLink="true">https://theproductiveprompter.com/docs/getting-things-out-of-my-head.html</guid>
+  <pubDate>Tue, 08 Dec 2026 12:00:00 -0500</pubDate>
+  <description>How I settled on Todoist and used one task list to decide what to focus on at work, at home, or while I was out.</description>
+</item>
 <item>
   <title>From Software Programmers to Software Pragmatists</title>
   <link>https://theproductiveprompter.com/docs/from-software-programmers-to-software-pragmatists.html</link>
