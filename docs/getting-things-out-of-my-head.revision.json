@@ -5,27 +5,28 @@
     "slug": "getting-things-out-of-my-head",
     "title": "Getting Things Out of My Head",
     "original_published_timestamp": "2026-12-08T12:00:00-05:00",
-    "source_html_sha256": "be7010bcdea6f905df4a11df2c3bcbf8fd598219921784444636c293424dbfae",
-    "source_markdown_sha256": "f9d2225b7ea82e0de4f57945708564c0312f573de29b44daa892c1eda448216f",
+    "source_html_sha256": "5da6c934a586d726ef3aab5266c4b52f590469300ba7ae73fc49e299dd68ad5b",
+    "source_markdown_sha256": "98eaddfe22250e044b13b7c86841a6914c560299e5c9ae6c6feefc24a9c2804e",
     "source_commit": null,
-    "source_observed_at": "2026-12-08T12:27:41Z"
+    "source_observed_at": "2026-12-10T12:04:47Z"
   },
-  "article_markdown": "\nBefore I had a system for my tasks, the hardest part was deciding what to focus on when I changed places. What could I get done while I was out of the house? What needed my attention at work? What made sense when I got home? I had to get my bearings each time.\n\nI went back and forth between Notion and Todoist for a long time. I could shape Notion around the way I wanted to work, and I could see myself spending more time changing the system than doing the tasks in it. I settled on Todoist and worked within what it already did.\n\n[Getting Things Done](https://gettingthingsdone.com/what-is-gtd/) gave me a way to think about getting commitments out of my head and deciding what to do with them. I wanted one place I could trust to hold my tasks. When an idea came up, I could put it in the inbox and get back to what I was doing. As I planned through the week, I could decide what to do with the things I had captured and put them in the projects they belonged to.\n\nThe projects gave me a place to keep related tasks together. Where I was helped me decide which of those tasks I could work on. When I went from work to home, I could come back to the same system and pick up the tasks that made sense there. I had somewhere to look when I needed to figure out what to focus on.\n\n![Four steps in the author's early task system: capture in the inbox, plan through the week, group tasks by project, and choose a task that fits the current context.](/assets/articles/getting-things-out-of-my-head/my-task-flow.svg)\n\n*Conceptual reconstruction of how I used Todoist. I chose what to work on based on where I was.*\n\nThis is Part 1 of the series. In Part 2, I'll get into Obsidian and what I wanted to keep beyond my task list.\n",
+  "article_markdown": "Before I had a system for my tasks, the hardest part was deciding what to focus on when I changed places. What could I get done while I was out of the house? What needed my attention at work? What made sense when I got home? I had to get my bearings each time.\n\nI went back and forth between Notion and Todoist for a long time. I could shape Notion around the way I wanted to work, and I could see myself spending more time changing the system than doing the tasks in it. I settled on Todoist and worked within what it already did.\n\n[Getting Things Done](https://gettingthingsdone.com/what-is-gtd/) (GTD) gave me a way to think about getting commitments out of my head and deciding what to do with them. I wanted one place I could trust to hold my tasks. When an idea came up, I could put it in my Todoist inbox and get back to what I was doing.\n\nI like the way [Todoist’s graphic](https://www.todoist.com/productivity-methods/getting-things-done#what-is-getting-things-done-gtd) shows how the five parts of GTD fit together. Say I’m at work and I put “furnace filter” in my inbox. I’ve captured it. When I come back to it, what’s the next thing I need to do? Go buy a filter, right? Well, do I know what size I need? If I don’t, I can be standing in an aisle full of furnace filters and still not know which one to get.\n\nSo my next task is to check the size when I get home. That’s the *clarify* part of GTD. I can keep “check the size” and “buy a filter” together in the same Todoist project. As I plan through the week, I can look back over the project. Have I checked the size yet? That’s the step Todoist’s graphic calls *review* and GTD calls *reflect*. Once I know the size, I can pick up a filter the next time I’m out.\n\n![Five GTD steps turn a Todoist reminder about a furnace filter into two related tasks. Check the size at home, then use it to buy the right filter while out.](/assets/articles/getting-things-out-of-my-head/my-task-flow.svg)\n\n*A simple example of GTD in Todoist. The project stays the same. What I can do while I’m out changes as soon as I know the size.*\n\nNow I can check “buy a filter” off my list. What do I do with the size? I’d like to have it right there with the task the next time I need to buy one.\n\nThis is Part 1 of an ongoing series on how I put my system together. I’ll walk through why I chose the tools I did, what I keep in each one and how I use them together. One of the things I’m trying to avoid is having to figure out the same thing twice.\n\nI’ll work my way up to Obsidian Agent. If I’ve already written down what I decided on a project and why, how much of the next task can I hand off to AI without having to explain the whole project all over again? In Part 2, I’ll get into Obsidian and what I wanted to keep beyond my task list.\n",
   "visuals": [
     {
       "visual_id": "my-task-flow",
       "kind": "workflow",
-      "title": "How I used one task list",
+      "title": "How the five GTD steps fit together in Todoist",
       "placement": {
-        "after_paragraph": "The projects gave me a place to keep related tasks together. Where I was helped me decide which of those tasks I could work on. When I went from work to home, I could come back to the same system and pick up the tasks that made sense there. I had somewhere to look when I needed to figure out what to focus on."
+        "after_paragraph": "So my next task is to check the size when I get home. That’s the *clarify* part of GTD. I can keep “check the size” and “buy a filter” together in the same Todoist project. As I plan through the week, I can look back over the project. Have I checked the size yet? That’s the step Todoist’s graphic calls *review* and GTD calls *reflect*. Once I know the size, I can pick up a filter the next time I’m out."
       },
-      "alt_text": "Four steps in the author's early task system: capture in the inbox, plan through the week, group tasks by project, and choose a task that fits the current context.",
-      "caption": "Conceptual reconstruction of how I used Todoist. I chose what to work on based on where I was.",
+      "alt_text": "Five GTD steps turn a Todoist reminder about a furnace filter into two related tasks. Check the size at home, then use it to buy the right filter while out.",
+      "caption": "A simple example of GTD in Todoist. The project stays the same. What I can do while I’m out changes as soon as I know the size.",
       "labels": [
-        "Capture in inbox",
-        "Plan the week",
-        "Group by project",
-        "Choose in context"
+        "Capture — Put “furnace filter” in the Todoist inbox",
+        "Clarify — Do I know what size to buy?",
+        "Organize — Group “check size” and “buy filter” in one project",
+        "Reflect — Check whether I have the size yet",
+        "Engage — Buy the right filter the next time I’m out"
       ],
       "edges": [
         {
@@ -39,6 +40,10 @@
         {
           "from": 2,
           "to": 3
+        },
+        {
+          "from": 3,
+          "to": 4
         }
       ],
       "public_path": "/assets/articles/getting-things-out-of-my-head/my-task-flow.svg"
