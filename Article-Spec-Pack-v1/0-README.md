@@ -4,13 +4,22 @@ This directory contains the provider-neutral article system for The Productive P
 
 ## Start here
 
-From any shell-capable host:
+For a new article, open a fresh [ChatGPT Work conversation](docs/chatgpt-work.md)
+and use it for drafting and follow-up. JO's native Article Flow controller owns
+the run, verification and publication. The Work guide covers approved local
+execution and the private file handoff when a Work conversation runs in the
+cloud. Codex can act as the native owner or run the full workflow on request.
+
+From the native owner on JO:
 
 ```text
 article-flow
 ```
 
-This is the complete host-neutral entrypoint. With no arguments, the globally installed command returns the seed question, exact start command, continuation protocol, human-decision boundary, and local-capability requirement as machine-readable JSON. Its Windows and WSL launchers point directly to this one local Git checkout, so there is no copied runtime to update. In a fresh Codex, ChatGPT Work, Claude Code/Cowork, Gemini, or other local-capable session, ask the agent to run `article-flow` and follow the returned protocol. No skill, uploaded prompt, provider-specific adapter, repository working directory, or copied command sequence is required.
+With no arguments, the globally installed command returns the seed question,
+the exact native start command, continuation protocol, human-decision boundary,
+and Work handoff entry point as JSON. Install Windows and WSL from the same
+approved source checkout. Verify both pins before resuming work.
 
 The first prompt is intentionally small:
 
@@ -220,7 +229,11 @@ Before a new claim task is dispatched, an explicitly authorized correction can r
 
 ## Capability boundary
 
-A model can participate when its host can execute the local `article-flow` command, call the optional local MCP tool, or when the controller can invoke it through a configured provider adapter. A remote chat page with no access to this machine cannot invoke the global local command; that is an explicit capability boundary, not a reason to copy the workflow into the remote product.
+A model can participate through an approved native host, a configured controller
+provider, or the [bound Work exchange](docs/chatgpt-work.md). A Work conversation
+with only cloud execution needs a qualified bridge or the private file relay
+to the native owner. Check actual Work and native controller receipts before
+reporting a completed journey.
 
 The optional stdio MCP adapter exposes `start`, `status`, `next`, `resume` and
 `gate`; `next` and `resume` return actions rather than executing the complete

@@ -2,8 +2,8 @@
   "manifest_schema_version": "2.0.0",
   "workflow_version": "3.2.0",
   "hash_algorithm": "sha256",
-  "generator_name_and_version": "article-flow 3.2.28",
-  "generated_at": "2026-11-26T19:33:03Z",
+  "generator_name_and_version": "article-flow 3.2.29",
+  "generated_at": "2026-12-15T10:08:13Z",
   "generated_from": "index",
   "files": [
     {
@@ -51,8 +51,8 @@
       "scope": "source",
       "role": "runtime",
       "rule_set": "integrity",
-      "sha256": "24d7471def96b173f3a2a5266348f1ea801fbdfe493f1e788eb9f6892dfc37e1",
-      "byte_size": 259
+      "sha256": "182629b7e95c5ab7f803ec0cd092e123bda832a111ac8c56050defb9efc4c358",
+      "byte_size": 725
     },
     {
       "path": "experiments/model-release/experiment.json",
@@ -123,7 +123,7 @@
       "scope": "spec",
       "role": "documentation",
       "rule_set": "overview",
-      "sha256": "1b48992db0e5853b8ef16a2f0603ab610ece420fc05fd3f2492c560f8424a36a",
+      "sha256": "4a8bc2b4fef24336beee874900dff14d1f785c02ee44f33854b2d3b8b5331949",
       "byte_size": 30237
     },
     {
@@ -303,6 +303,14 @@
       "byte_size": 18497
     },
     {
+      "path": "docs/chatgpt-work.md",
+      "scope": "spec",
+      "role": "documentation",
+      "rule_set": "editorial",
+      "sha256": "a516987e4cc92346f5e273978f81102bf752c8529d6fb86bf8e42f32e80aa05f",
+      "byte_size": 6929
+    },
+    {
       "path": "docs/editorial-handoff.md",
       "scope": "spec",
       "role": "normative",
@@ -315,8 +323,8 @@
       "scope": "spec",
       "role": "normative",
       "rule_set": "editorial",
-      "sha256": "4034f60ecdd08c738285c2068536883931056096e549a987a74ac67cd562b831",
-      "byte_size": 37266
+      "sha256": "29b8096933f097e6ee6da7644370140608fee57fab1b012727e8cfc15f7e6ac3",
+      "byte_size": 37720
     },
     {
       "path": "evaluations/adversarial-cases.json",
@@ -731,8 +739,8 @@
       "scope": "spec",
       "role": "runtime",
       "rule_set": "controller",
-      "sha256": "801c63356b3e0b20f294efb2539e26118f666b44e725be664e98f67ffff47d83",
-      "byte_size": 751577
+      "sha256": "f40447e7edeb8cdd82481db514db38488d324baa0a5d874d71704e5086472057",
+      "byte_size": 754294
     },
     {
       "path": "scripts/article_maintenance.py",
@@ -845,6 +853,14 @@
       "rule_set": "editorial",
       "sha256": "7761cbc861a86a782fc5fcb8a78f38743459d77bf4fc47aacdacfa4218a2c808",
       "byte_size": 20972
+    },
+    {
+      "path": "scripts/work_session.py",
+      "scope": "spec",
+      "role": "runtime",
+      "rule_set": "controller",
+      "sha256": "974f5843fb0db5720ce031f0bf3da5690a507344d46959eac09c8bd308ccab53",
+      "byte_size": 19288
     },
     {
       "path": "scripts/workflow_diagram.py",
@@ -983,6 +999,14 @@
       "byte_size": 12928
     },
     {
+      "path": "tests/test_work_session.py",
+      "scope": "spec",
+      "role": "runtime",
+      "rule_set": "conformance",
+      "sha256": "f02f6a0fe83b05c4745a976a1630ed2eacc2e9373390aea32141274db86d3a00",
+      "byte_size": 9596
+    },
+    {
       "path": "workflow/article-recipe.defaults.json",
       "scope": "spec",
       "role": "template",
@@ -1011,8 +1035,8 @@
       "scope": "spec",
       "role": "runtime",
       "rule_set": "integrity",
-      "sha256": "b32b3b6d380b8af3f9492b828b7a9d59a0031094acc8c18921cff35f6a89e615",
-      "byte_size": 19192
+      "sha256": "76e8834f6f181db591ef44c4bbd128e73b454ca8c1a899e8a3a55d67d43a0dc0",
+      "byte_size": 19597
     },
     {
       "path": "workflow/workflow.json",
