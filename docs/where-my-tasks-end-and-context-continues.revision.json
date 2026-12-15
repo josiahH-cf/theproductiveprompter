@@ -1,0 +1,81 @@
+{
+  "source": {
+    "revision_source_version": "1.0.0",
+    "canonical_url": "https://theproductiveprompter.com/docs/where-my-tasks-end-and-context-continues.html",
+    "slug": "where-my-tasks-end-and-context-continues",
+    "title": "Building a Second Brain in Obsidian",
+    "original_published_timestamp": "2026-12-15T12:00:00-05:00",
+    "source_html_sha256": "24180cb829544f4783b85360af511fcf6b33a456eb29f6e32e71c139b620f9d7",
+    "source_markdown_sha256": "ed65d44b48035814c0aef8021aca6c250bba8ddb157220c18df46b3d7be0e6e3",
+    "source_commit": null,
+    "source_observed_at": "2026-12-15T15:24:30Z"
+  },
+  "article_markdown": "# Building a Second Brain in Obsidian\n\nIn [Getting Things Out of My Head](https://theproductiveprompter.com/docs/getting-things-out-of-my-head.html), I used the example of buying a furnace filter. Once I've bought it, I can check the task off in Todoist. But what about the size of the filter? That's something I want to know the next time I go to buy one. I don't need a task reminding me of it every day.\n\nThat's the distinction I wanted to make with Obsidian. By July of 2025, I was using Todoist to manage my tasks and creating a daily note in Obsidian. I'd carry important notes from one day into the next. I had a place for the things I needed to do and another place for the things I wanted to remember.\n\nI use Obsidian to hold ideas and context worth keeping. Where do I put an idea that I haven't decided to act on yet? What about notes from a conversation, or the reasoning behind a decision I made on a project? I may finish a task today and still need that information six months from now. I use Obsidian for both the context that matters today and the documentation I'll want to come back to.\n\nI still want Todoist to be the place I go to figure out what I can do next. It holds my actions, the work I've handed off and the work that's still in progress. I use Obsidian as my second brain. If Todoist is my hands and Obsidian is my brain, I think of AI as the nervous system connecting the two.\n\nHere's how that looks in my system today. In December, I put a task in my Todoist inbox about improving my weekly review. I wanted to simplify it and see more of the week's meetings instead of just today and tomorrow. Those were tentative ideas when I wrote them down. Obsidian Agent had a note with the same request and the questions that still needed answers.\n\nI wanted to define what I needed to see in the calendar over seven days. I also wanted a shorter weekly review that wouldn't have me answering questions I'd already settled. During a recent round of work on my agent harness, I had two related specifications in Obsidian for that task, one for each of those changes. They included how to check whether the changes worked.\n\nThat's where the handoff to AI comes in. I set the direction, decide what the work should accomplish and prioritize it. The agent takes the scoped work and carries out the changes. In this case the implementation passed the repository's required checks, and the specifications and result were recorded back in Obsidian. The original Todoist task was checked off afterward.\n\nThat sequence is schematic. I could verify the completed task and the work behind it separately. I couldn't trace the exact checkbox action back to the implementation run, so I'm not claiming this one run did every step by itself.\n\n![Jo directs the Todoist task and scoped implementation. In Obsidian, two specifications rejoin at AI-supported implementation and checks. Obsidian retains the result. A dashed link from later Todoist completion identifies the original task record only.](/assets/articles/where-my-tasks-end-and-context-continues/weekly-review-system-flow.svg)\n\n*A schematic of the work. The dashed line identifies the original Todoist task record. The later checkbox action and the implementation were verified separately, and the link between them remains unverified.*\n\nWhat I like about this division is that closing the task doesn't mean losing the reasoning that went into it. The next time I want to improve my weekly review, I can start with what I've already decided. My goal is to keep that context available for future work with AI. Like the filter size, the specifications, decisions and recorded result are still there after the task is done.\n",
+  "visuals": [
+    {
+      "visual_id": "weekly-review-system-flow",
+      "kind": "workflow",
+      "title": "A schematic weekly-review path",
+      "placement": {
+        "after_paragraph": "That sequence is schematic. I could verify the completed task and the work behind it separately. I couldn't trace the exact checkbox action back to the implementation run, so I'm not claiming this one run did every step by itself."
+      },
+      "alt_text": "Jo directs the Todoist task and scoped implementation. In Obsidian, two specifications rejoin at AI-supported implementation and checks. Obsidian retains the result. A dashed link from later Todoist completion identifies the original task record only.",
+      "caption": "A schematic of the work. The dashed line identifies the original Todoist task record. The later checkbox action and the implementation were verified separately, and the link between them remains unverified.",
+      "labels": [
+        "Jo sets direction, scope, priority",
+        "Todoist task: improve weekly review",
+        "Obsidian keeps request and questions",
+        "Spec: seven-day calendar view",
+        "Spec: shorter weekly review",
+        "AI-supported implementation and required checks",
+        "Obsidian keeps specifications and result",
+        "Todoist completed later; run link unverified"
+      ],
+      "edges": [
+        {
+          "from": 0,
+          "to": 1,
+          "label": "sets direction"
+        },
+        {
+          "from": 1,
+          "to": 2
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "label": "scope one"
+        },
+        {
+          "from": 2,
+          "to": 4,
+          "label": "scope two"
+        },
+        {
+          "from": 3,
+          "to": 5
+        },
+        {
+          "from": 4,
+          "to": 5
+        },
+        {
+          "from": 5,
+          "to": 6,
+          "label": "retained result"
+        },
+        {
+          "from": 0,
+          "to": 5,
+          "label": "directs scoped work"
+        },
+        {
+          "from": 7,
+          "to": 1,
+          "label": "same task record"
+        }
+      ],
+      "public_path": "/assets/articles/where-my-tasks-end-and-context-continues/weekly-review-system-flow.svg"
+    }
+  ]
+}

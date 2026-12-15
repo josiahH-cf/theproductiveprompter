@@ -5,10 +5,17 @@
     <link>https://theproductiveprompter.com/docs/blog.html</link>
     <description>Practical writing on AI workflows, prompting systems, evaluation, and publication design.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 12:04:46 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 12:00:00 -0500</lastBuildDate>
     <atom:link href="https://theproductiveprompter.com/feed.xml" rel="self" type="application/rss+xml"/>
 
     <!-- ARTICLE_FLOW_FEED_START -->
+<item>
+  <title>Building a Second Brain in Obsidian</title>
+  <link>https://theproductiveprompter.com/docs/where-my-tasks-end-and-context-continues.html</link>
+  <guid isPermaLink="true">https://theproductiveprompter.com/docs/where-my-tasks-end-and-context-continues.html</guid>
+  <pubDate>Tue, 15 Dec 2026 12:00:00 -0500</pubDate>
+  <description>I use Todoist for actions and Obsidian for context worth keeping. In a schematic weekly-review example, AI connects scoped work under my direction while the specifications, decisions and recorded result remain after the task is done.</description>
+</item>
 <item>
   <title>Getting Things Out of My Head</title>
   <link>https://theproductiveprompter.com/docs/getting-things-out-of-my-head.html</link>
