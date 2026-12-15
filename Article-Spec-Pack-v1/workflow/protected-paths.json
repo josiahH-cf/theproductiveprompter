@@ -648,6 +648,24 @@
       "rule_set": "editorial"
     },
     {
+      "path": "docs/chatgpt-work.md",
+      "scope": "spec",
+      "role": "documentation",
+      "rule_set": "editorial"
+    },
+    {
+      "path": "scripts/work_session.py",
+      "scope": "spec",
+      "role": "runtime",
+      "rule_set": "controller"
+    },
+    {
+      "path": "tests/test_work_session.py",
+      "scope": "spec",
+      "role": "runtime",
+      "rule_set": "conformance"
+    },
+    {
       "path": "docs/editorial-handoff.md",
       "scope": "spec",
       "role": "normative",

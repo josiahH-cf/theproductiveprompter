@@ -6,6 +6,13 @@ Article Flow keeps one author voice while adapting to reader, purpose and subjec
 
 ## Authority and evidence
 
+New articles start in [ChatGPT Work](chatgpt-work.md) by default. The Work
+conversation owns its writing outputs. The native controller on JO owns the
+versioned task, its accepted artifacts, verification and publication. Carry the
+same Work request, conversation and actual model observation through each
+writing return. A native launch or configured model is distinct from Work
+authorship. Author choices retain the exact question and source revision.
+
 The protected `profiles/voice-profile.v1.json` is unchanged historical trial evidence. It is not an authentic writing sample. `profiles/voice-profile.capstone.v1.json` supplies the provisional baseline; `profiles/voice-evidence.capstone.v1.json` holds exact quotations, locations, scope, exceptions and classifications from the author's confirmed self-written capstone. Accepted preferences version the runtime guide through `editorial accept`. The current runtime pointer chooses a version, each run freezes its profile, and the writer receives a compact projection. There is one active guide, not an additional competing style manual.
 
 For new snapshots containing `AF-VOICE-002`, an accepted scoped preference reaches the writer as its active instruction after scope filtering. Full confirmation responses, before/after and kept examples, candidate labels, reasons and regression checks remain private immutable learning evidence; they do not become prose instructions. This projection changes no accepted preference or approval. Older frozen snapshots retain their original preference envelopes.

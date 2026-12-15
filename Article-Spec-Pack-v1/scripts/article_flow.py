@@ -53,9 +53,10 @@ import revision_import
 import revision_handoff
 import revision_bundle
 import revision_images
+import work_session
 import workflow_diagram
 
-CONTROLLER_VERSION = "3.2.28"
+CONTROLLER_VERSION = "3.2.29"
 SCRIPT_PATH = Path(__file__).resolve()
 SPEC_ROOT = SCRIPT_PATH.parent.parent
 REPO_ROOT = SPEC_ROOT.parent
@@ -80,6 +81,8 @@ def bootstrap_payload() -> dict[str, Any]:
         "action": "request_seed",
         "question": SEED_QUESTION,
         "start_command": ["article-flow", "capture", "<verbatim operator seed>", "--auto", "--json"],
+        "preferred_authoring_surface": "ChatGPT Work",
+        "work_session_command": ["article-flow", "work-session", "--help"],
         "draft_work_command": ["article-flow", "work", "--help"],
         "model_release_command": ["article-flow", "model-release", "update", "--json"],
         "revision_import_command": ["article-flow", "revise", "--handoff-file", "<private response file>", "--unattended-editorial", "--authorization", "<actual author instruction>", "--auto", "--json"],
@@ -4702,6 +4705,9 @@ def command_execute_stage(args: argparse.Namespace) -> int:
                     raise FlowError("Task packet changed across model execution", EXIT_INTEGRITY, issue)
 
             require_exact_packet("task_packet_changed_before_execution")
+            if work_session.writing_task(sys.modules[__name__], run, state):
+                emit(work_session.task_action(sys.modules[__name__], run, packet, packet_hash), args.json)
+                return EXIT_WAITING
             resumable, resume_issue = resumable_model_output(directory, run, packet_path, packet)
             require_exact_packet("task_packet_changed_during_receipt_resume")
             if resume_issue:
@@ -6423,6 +6429,8 @@ def _next_state_payload(directory: Path, run: dict[str, Any]) -> dict[str, Any]:
         packet_path, packet = current_packet(directory, run)
     else:
         packet_path, packet = task_packet(directory, run)
+    if work_session.writing_task(sys.modules[__name__], run, state):
+        return work_session.task_action(sys.modules[__name__], run, packet, sha256_path(packet_path))
     expected = packet["expected_outputs"][0]
     resumable, resume_issue = resumable_model_output(directory, run, packet_path, packet)
     if resume_issue:
@@ -6482,6 +6490,11 @@ def command_clarify(args: argparse.Namespace) -> int:
     return EXIT_OK
 
 
+def new_run_id(seed: str) -> str:
+    stamp = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+    return f"AF-{stamp}-{slugify(seed)}-{secrets.token_hex(4)}"
+
+
 def command_start(args: argparse.Namespace) -> int:
     if getattr(args, "approved_voice", False) and not getattr(args, "model_release", False):
         raise FlowError("Approved voice reuse requires an authorized model-release article", EXIT_USAGE)
@@ -6501,10 +6514,11 @@ def command_start(args: argparse.Namespace) -> int:
         return EXIT_WAITING
     if not seed.strip():
         raise FlowError("Seed cannot be empty", EXIT_USAGE)
+    work_binding = getattr(args, "_work_session", None)
+    if getattr(args, "draft_provider", None) == work_session.PROVIDER and not work_binding:
+        raise FlowError("Start ChatGPT Work writing with article-flow work-session launch", EXIT_USAGE)
     validate_draft_model(getattr(args, 'draft_model', None), getattr(args, 'draft_provider', None))
-    now = dt.datetime.now(dt.timezone.utc)
-    stamp = now.strftime("%Y%m%dT%H%M%SZ")
-    run_id = f"AF-{stamp}-{slugify(args.slug or seed)}-{secrets.token_hex(4)}"
+    run_id = work_binding["run_id"] if work_binding else new_run_id(args.slug or seed)
     intake = getattr(args, "_external_revision_intake", None)
     if intake is not None:
         revision_import.reserve(sys.modules[__name__], intake, run_id)
@@ -6541,6 +6555,8 @@ def command_start(args: argparse.Namespace) -> int:
     }
     if intake is not None:
         run["run_overrides"]["external_revision_intake"] = intake
+    if work_binding is not None:
+        run["run_overrides"]["work_session"] = work_binding
     save_run(directory, run)
     append_event(directory, run, "RUN_CREATED", "controller", {"workflow_version": run["workflow_version"], "controller_version": CONTROLLER_VERSION})
     # Save the seed and exact route request before acquiring the shared
@@ -7090,7 +7106,8 @@ def command_submit(args: argparse.Namespace) -> int:
             source_is_run_submission = True
         except ValueError:
             source_is_run_submission = False
-        if is_v3_run(run) and source != expected_output:
+        work_return = getattr(args, "_work_return", None)
+        if is_v3_run(run) and source != expected_output and work_return is None:
             raise FlowError(
                 "Workflow 3 submissions must use the exact output path bound by the current task packet",
                 EXIT_INTEGRITY,
@@ -7150,6 +7167,12 @@ def command_submit(args: argparse.Namespace) -> int:
                 block_attempt_reconciliation(directory, run, args.stage, attempt, packet_hash, issue)
                 raise FlowError(f"Task input changed before submission: {item['id']}", EXIT_INTEGRITY, issue)
             declared_inputs.append((input_path, str(item["sha256"]), str(item["id"])))
+        if work_return is not None and not expected_output.is_relative_to(submissions_root):
+            raise FlowError("Work output path escaped the run submissions", EXIT_INTEGRITY)
+        work_session.record_return(sys.modules[__name__], directory, run, packet_value,
+                                   packet_hash, dispatch_sequence, source_hash, work_return)
+        if work_return is not None:
+            immutable_write(expected_output, source_bytes)
         try:
             immutable_write(destination, source_bytes)
         except (FlowError, OSError) as exc:
@@ -10125,7 +10148,7 @@ def package_writing_provenance(directory: Path, run: dict[str, Any]) -> dict[str
                 raise FlowError("Agent-hosted writing acceptance is not bound to its task/output/gate", EXIT_INTEGRITY,
                                 {"stage": stage, "acceptance_event_hash": event["event_hash"]})
             checked_path(output)
-            accepted.append({
+            acceptance = {
                 "stage": stage, "attempt": attempt,
                 "provider_id": chosen["provider"], "model_id": chosen["model"],
                 "configured_reasoning_effort": chosen.get("reasoning_effort"),
@@ -10133,7 +10156,19 @@ def package_writing_provenance(directory: Path, run: dict[str, Any]) -> dict[str
                 "task": {key: task_item[key] for key in ("path", "sha256")},
                 "output": {key: output[key] for key in ("path", "sha256")},
                 "gate_receipt": {key: gate_item[key] for key in ("path", "sha256")},
-            })
+            }
+            if run.get("run_overrides", {}).get("work_session"):
+                work_item = artifacts.get((f"work-return:{packet_hash}",
+                                           (receipt.get("artifact_hashes") or {}).get(f"work-return:{packet_hash}")))
+                if not work_item or work_item.get("artifact_id") not in output.get("inputs", []):
+                    raise FlowError("Work authorship lacks its bound native return receipt", EXIT_INTEGRITY)
+                work_return = load_json(checked_path(work_item))
+                if (work_return.get("output_sha256") != output["sha256"]
+                        or work_return.get("request_id") != run["run_overrides"]["work_session"]["request_id"]
+                        or work_return.get("native_packet_sha256") != packet_hash):
+                    raise FlowError("Work return does not match packaged writing provenance", EXIT_INTEGRITY)
+                acceptance["work_return"] = {"sha256": work_item["sha256"], "receipt": work_return}
+            accepted.append(acceptance)
     accepted_models = {event["payload"].get("actual_model_id") for event in events
                        if event.get("type") == "WRITING_MODEL_ACCEPTED" and event["payload"].get("stage") in V3_WRITING_STATES}
     if accepted and set(run.get("model_experiment", {}).get("actual_models", [])) != accepted_models:
@@ -12749,6 +12784,7 @@ def build_parser() -> argparse.ArgumentParser:
 
     editorial_workbench.parser(sub, add_json)
     draft_work.parser(sub, add_json)
+    work_session.parser(sub, add_json)
     intake_resume = sub.add_parser("resume-intake", help="Finish the existing capture after an interrupted intake.")
     intake_resume.add_argument("run_id")
     intake_resume.add_argument("--seed-file", help="Exact original seed for older intakes without a saved copy.")
@@ -13011,6 +13047,8 @@ def main(argv: Sequence[str] | None = None) -> int:
             return editorial_workbench.command(sys.modules[__name__], args)
         if args.command == "work":
             return draft_work.command(sys.modules[__name__], args)
+        if args.command == "work-session":
+            return work_session.command(sys.modules[__name__], args)
         if args.command == "resume-intake":
             return command_resume_intake(args)
         if args.command == "clarify":

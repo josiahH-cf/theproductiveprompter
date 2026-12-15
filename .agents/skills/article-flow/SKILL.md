@@ -3,13 +3,15 @@ name: article-flow
 description: Start, resume, revise, inspect, or improve The Productive Prompter Article Flow workflow, including evidence-backed author voice, bounded editorial collaboration, article maintenance, and automatic model-release articles. Use for $article-flow, /article-flow, or requests to use Article Flow.
 ---
 
+Use ChatGPT Work as the default launch and authoring conversation for new articles. Follow the installed pack's `docs/chatgpt-work.md` to bind the original Work conversation, exact model and effort, and writing packets to one native Run on JO. With cloud-only Work, use the private `article-flow work-session` file exchange through the native owner. The same Work conversation receives drafts and the bound questions. Codex can own native verification and publication, or author when Jo requests that entry point.
+
 Run the installed article-flow command with no arguments and follow its returned protocol and exact command arrays. The controller owns task packets, decisions, publication, and live verification.
 
 For ordinary new articles, preserve the supplied seed verbatim in the returned start_command. If no idea was supplied, present the returned question and wait. For an existing run, preserve its stored seed and inspect or resume its run ID. Inspection does not start an article.
 
 For a new-model article or automatic model-release campaign, use the returned model_release_command. It publishes a researched article using the pinned voice guide authorized by the author, verifies it, runs only missing frozen-prompt model/settings trials, and republishes the linked model cards and immutable run pages. This author explicitly authorized automatic approved-voice reuse for model-release articles; ordinary articles retain their voice choice. Supply an exact --model ID only when the user specifies one; never substitute a successor. A custom article seed can be supplied as a UTF-8 --seed-file. Read the final controller report; no live URL is established until verified.
 
-If the command does not resolve, use article-flow.cmd on native Windows or /home/josiah/.local/bin/article-flow in WSL. In Git Bash use article-flow.cmd, including in returned arrays. If local command execution is unavailable, report that limitation. Read article-flow --help for inspection or revision commands.
+If the command does not resolve, use article-flow.cmd on native Windows or /home/josiah/.local/bin/article-flow in WSL. In Git Bash use article-flow.cmd, including in returned arrays. If Work cannot reach JO, prepare the bound request for the native owner and retain the returned Run ID. Read article-flow --help for inspection or revision commands.
 
 For perform_task, read only the task_packet, create the expected_output, then execute submission_command. Wait for an ongoing stage before resuming or retrying. For a normal human_decision, present all three exact passages through the host's selectable-question tool and wait for the author's actual answer; elapsed time and a preselected option are not answers. Continue with the returned command after selection.
 

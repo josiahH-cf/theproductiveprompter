@@ -9,6 +9,16 @@ Complete record of all changes made during migration from chapter-oriented docum
 
 ---
 
+## December 15, 2026 · Article Flow from ChatGPT Work (3.2.29)
+
+- Start new articles in ChatGPT Work. Use the installed JO controller for
+  validation and publication, including when a local Codex session owns those
+  steps. The documented file exchange supports cloud Work with a native relay.
+- Reserve one Run per Work request and return the same receipt after a retry.
+  Bind each returned draft, voice probe or edit to its conversation, exact
+  controller task, observed route and bytes. Preserve the native voice and
+  publication gates and keep handoff receipts in the private package.
+
 ## November 26, 2026: Continue Article Flow draft work while verification is pending (3.2.28)
 
 - Preserve the seed and writer request before acquiring the shared model lock. A denied write returns the original Run ID, a recovery command and an export path.

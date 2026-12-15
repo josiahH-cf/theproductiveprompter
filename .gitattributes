@@ -2,6 +2,18 @@
 .github/copilot-instructions.md -text
 Article-Spec-Pack-v1/** -text
 
+# Article Flow validates these release inputs byte for byte on Windows and WSL.
+.agents/skills/article-flow/** -text
+.claude/skills/article-flow/** -text
+styles.css -text
+scripts/model_experiment.py -text
+scripts/model_experiment_views.py -text
+scripts/model_release_article.py -text
+tests/test_model_experiment.py -text
+tests/test_model_release_article.py -text
+experiments/model-release/experiment.json -text
+experiments/model-release/preview-template.html -text
+
 # Keep the frozen challenge and captured evidence byte-for-byte on every platform.
 experiments/model-release/prompt.txt -text
 experiments/model-release/records/** -text
