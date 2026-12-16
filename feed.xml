@@ -5,7 +5,7 @@
     <link>https://theproductiveprompter.com/docs/blog.html</link>
     <description>Practical writing on AI workflows, prompting systems, evaluation, and publication design.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 12:00:00 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 16:41:49 +0000</lastBuildDate>
     <atom:link href="https://theproductiveprompter.com/feed.xml" rel="self" type="application/rss+xml"/>
 
     <!-- ARTICLE_FLOW_FEED_START -->
@@ -14,7 +14,7 @@
   <link>https://theproductiveprompter.com/docs/where-my-tasks-end-and-context-continues.html</link>
   <guid isPermaLink="true">https://theproductiveprompter.com/docs/where-my-tasks-end-and-context-continues.html</guid>
   <pubDate>Tue, 15 Dec 2026 12:00:00 -0500</pubDate>
-  <description>I use Todoist for actions and Obsidian for context worth keeping. In a schematic weekly-review example, AI connects scoped work under my direction while the specifications, decisions and recorded result remain after the task is done.</description>
+  <description>I use Todoist to keep actions visible and Obsidian to retain the questions, specifications, and results I may need later. One weekly-review example shows how AI supports scoped work under my direction, while the implementation and later task completion remain separately verified.</description>
 </item>
 <item>
   <title>Getting Things Out of My Head</title>
