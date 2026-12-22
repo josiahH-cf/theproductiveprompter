@@ -5,10 +5,17 @@
     <link>https://theproductiveprompter.com/docs/blog.html</link>
     <description>Practical writing on AI workflows, prompting systems, evaluation, and publication design.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 16:41:49 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 12:00:00 -0500</lastBuildDate>
     <atom:link href="https://theproductiveprompter.com/feed.xml" rel="self" type="application/rss+xml"/>
 
     <!-- ARTICLE_FLOW_FEED_START -->
+<item>
+  <title>Connecting the Notes to the Work</title>
+  <link>https://theproductiveprompter.com/docs/connecting-the-notes-to-the-work.html</link>
+  <guid isPermaLink="true">https://theproductiveprompter.com/docs/connecting-the-notes-to-the-work.html</guid>
+  <pubDate>Tue, 22 Dec 2026 12:00:00 -0500</pubDate>
+  <description>How a project note in Obsidian can explain why a particular task in Todoist is the next step toward a goal.</description>
+</item>
 <item>
   <title>Building a Second Brain in Obsidian</title>
   <link>https://theproductiveprompter.com/docs/where-my-tasks-end-and-context-continues.html</link>

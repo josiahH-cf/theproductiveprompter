@@ -1,0 +1,14 @@
+{
+  "source": {
+    "revision_source_version": "1.0.0",
+    "canonical_url": "https://theproductiveprompter.com/docs/connecting-the-notes-to-the-work.html",
+    "slug": "connecting-the-notes-to-the-work",
+    "title": "Connecting the Notes to the Work",
+    "original_published_timestamp": "2026-12-22T12:00:00-05:00",
+    "source_html_sha256": "e3bbf52710712d6fd5287232e775298190abc164103e1839ff6d862cc62117d9",
+    "source_markdown_sha256": "18c6cb696fc270a510e40fbbd5c2de369ea2b9cbd89a837f87955ccd1296cb51",
+    "source_commit": null,
+    "source_observed_at": "2026-12-22T11:33:54Z"
+  },
+  "article_markdown": "# Connecting the Notes to the Work\n\nSuppose I have a task in Todoist: **Ask the library about reserving a meeting room.**\n\nI know what I need to do when I look at that task. What I can't tell from it is why I wanted a meeting room or why I chose the library over a coffee shop.\n\nBy July 2025, I had noticed a problem with my weekly review. Without being able to see my goals in one place, I could end up giving more attention to whatever looked urgent. I wanted to see how my tasks and projects contributed to those goals without having another tool that took a lot of time to maintain.\n\nIn [Part 2](https://theproductiveprompter.com/docs/where-my-tasks-end-and-context-continues.html), I explained how I use Todoist to see what I need to do next and Obsidian to remember why I made decisions about my projects. If I wanted to make it easier to see why asking the library made sense, I could keep a note for the meeting in Obsidian:\n\n- **Outcome:** Hold a small neighborhood meeting where everyone can hear and participate in the discussion.\n- **Decision:** Find a meeting room at the library rather than meet at a coffee shop.\n- **Reason:** We'd want a quiet space where we could all sit together and talk without competing with the noise around us.\n- **Next action:** Ask the library about reserving a meeting room (link to the task in Todoist).\n\nOnce the task exists in Todoist, I could [copy its link](https://www.todoist.com/help/todoist/features/introduction-to-tasks-080OAXric) and attach it to the [task name in my note](https://help.obsidian.md/syntax). When I returned to the project in Obsidian, I could click the name to open the task in Todoist.\n\nEven after I'd called the library and checked off the task, I'd want to keep the reason for choosing it. If a room wasn't available, I'd know what to look for elsewhere: a quiet place where the group could sit together.\n\nCreating a task from a decision, linking it to the project note and finding the relevant context again are all steps that could repeat as I work through other projects. In Part 4, I'll look at which of those steps could be automated.\n"
+}
