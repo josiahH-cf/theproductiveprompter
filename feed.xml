@@ -5,10 +5,17 @@
     <link>https://theproductiveprompter.com/docs/blog.html</link>
     <description>Practical writing on AI workflows, prompting systems, evaluation, and publication design.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 12:37:30 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 12:00:00 -0500</lastBuildDate>
     <atom:link href="https://theproductiveprompter.com/feed.xml" rel="self" type="application/rss+xml"/>
 
     <!-- ARTICLE_FLOW_FEED_START -->
+<item>
+  <title>Who Maintains the System?</title>
+  <link>https://theproductiveprompter.com/docs/who-maintains-the-system.html</link>
+  <guid isPermaLink="true">https://theproductiveprompter.com/docs/who-maintains-the-system.html</guid>
+  <pubDate>Thu, 31 Dec 2026 12:00:00 -0500</pubDate>
+  <description>What changes when AI can maintain project context and tasks, while I still decide what matters and judge the result?</description>
+</item>
 <item>
   <title>Connecting the Notes to the Work</title>
   <link>https://theproductiveprompter.com/docs/connecting-the-notes-to-the-work.html</link>

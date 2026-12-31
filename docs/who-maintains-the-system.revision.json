@@ -1,0 +1,60 @@
+{
+  "source": {
+    "revision_source_version": "1.0.0",
+    "canonical_url": "https://theproductiveprompter.com/docs/who-maintains-the-system.html",
+    "slug": "who-maintains-the-system",
+    "title": "Who Maintains the System?",
+    "original_published_timestamp": "2026-12-31T12:00:00-05:00",
+    "source_html_sha256": "a75325e1d20b1c41842c088425753a0310025683bec52d6b204d6fe02f2ec09e",
+    "source_markdown_sha256": "97f37645e7eb304d148195a6f2d3a97fb7b51ed118caabe1c4e084695a8a2504",
+    "source_commit": null,
+    "source_observed_at": "2026-12-31T08:42:26Z"
+  },
+  "article_markdown": "# Who Maintains the System?\n\nI think the more interesting change AI brings to project management is who maintains the system itself. In [Part 3](https://theproductiveprompter.com/docs/connecting-the-notes-to-the-work.html), I described AI as the nervous system connecting the context I've collected with the things I need to do. I intended to follow that up by talking about which parts of that process I could automate.\n\nI used to manage most of my system by hand. Now, when AI can do that work reliably, I don't think I should be doing it myself. That applies as much to the context surrounding my projects as it does to the tasks within them.\n\n## What makes it a system?\n\nBy July 2025, I was keeping my tasks in Todoist and writing a daily note in Obsidian. The distinction I made in [Part 2](https://theproductiveprompter.com/docs/where-my-tasks-end-and-context-continues.html) was that knowing what I need to do is different from knowing why I need to do it.\n\nA project starts with something I want to accomplish. I have to decide where that work fits in relation to my other projects. As I learn more about the project, I accumulate context: decisions I've made, things I've tried, requirements and questions that still need answering. That context informs the tasks I create. Once I actually do the work, there's new information that belongs in the project and may change what I need to do next.\n\nI think of this as a loop. Even a task that goes exactly as planned can have implications for other tasks. And if something doesn't work, I want to be able to understand why when I come back to the project. The notes and the tasks need to reflect the same understanding of where the project stands.\n\n![Schematic loop links human intent to project context, tasks, execution and review. Review informs the next intent and changes to context. AI can maintain context and tasks when reliable.](/assets/articles/who-maintains-the-system/system-stewardship-loop.svg)\n\n*This is how I think of the project loop. AI can help keep context and tasks current. I still decide where the project is going and whether the results meet my intent.*\n\n## The work of managing the work\n\nConsider the weekly review I wrote about in Part 2. I described keeping specifications for two pieces of work, along with records of their implementation checks. The checks passed, and a task was checked off. Those were verified separately, so I can't say that checking off the task was tied to the verified implementation. When I sit down to review my work, I want to know what actually changed.\n\nSuppose I have a project with several outstanding tasks. If the work on one task reveals that a requirement for another has changed, there's more to do than record the result. The project notes need to capture what was learned, and the remaining tasks need to reflect the new information. If AI has access to the relevant context and can verify the change, I want it to maintain those relationships. If the implications aren't clear, I want that question brought to my attention.\n\nFor that to work, I need to define how I want information and work to relate to each other. I shouldn't have to anticipate every possible change to the project and set up a separate automation for it. Within those bounds, AI can help maintain the system even as the project changes.\n\n## Where I fit\n\nI still decide what I want done and where it fits with everything else. If the requirements change because I've changed my mind about what the project should accomplish, that's my decision to make. I'm also responsible for determining whether the work actually accomplishes what I intended.\n\nThis is how I draw the line when deciding what to delegate. If the work consists of keeping the context or the tasks up to date, and AI can do it dependably within the permissions I've given it, I want AI to do it. If the work calls for a decision about what matters to me or whether the result is acceptable, I want the relevant information brought back to me so I can make that decision.\n",
+  "visuals": [
+    {
+      "visual_id": "system-stewardship-loop",
+      "kind": "workflow",
+      "title": "How the project system keeps learning",
+      "placement": {
+        "after_paragraph": "I think of this as a loop. Even a task that goes exactly as planned can have implications for other tasks. And if something doesn't work, I want to be able to understand why when I come back to the project. The notes and the tasks need to reflect the same understanding of where the project stands."
+      },
+      "alt_text": "Schematic loop links human intent to project context, tasks, execution and review. Review informs the next intent and changes to context. AI can maintain context and tasks when reliable.",
+      "caption": "This is how I think of the project loop. AI can help keep context and tasks current. I still decide where the project is going and whether the results meet my intent.",
+      "labels": [
+        "Intent / human direction",
+        "Context / retained knowledge",
+        "Tasks / next actions",
+        "Execution / observed work",
+        "Review / human judgment"
+      ],
+      "edges": [
+        {
+          "from": 0,
+          "to": 1
+        },
+        {
+          "from": 1,
+          "to": 2
+        },
+        {
+          "from": 2,
+          "to": 3
+        },
+        {
+          "from": 3,
+          "to": 4
+        },
+        {
+          "from": 4,
+          "to": 0
+        },
+        {
+          "from": 4,
+          "to": 1
+        }
+      ],
+      "public_path": "/assets/articles/who-maintains-the-system/system-stewardship-loop.svg"
+    }
+  ]
+}
